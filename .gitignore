@@ -9,10 +9,5 @@ __pycache__/
 # Mac
 .DS_Store
 
-# Your notes and the index built from them
-data/index/
-data/pdfs/**/*.pdf
-data/pdfs/**/*.PDF
-
 # Generated results
 eval/results.csv

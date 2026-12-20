@@ -1,3 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
 # Core RAG
 langchain-core>=0.3
 langchain-community>=0.3
